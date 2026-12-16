@@ -85,7 +85,14 @@ Quick Commerce Analytics/
 ## How to Run This Project
 1. **Clone the repository:**
    `ash
-   git clone https://github.com
+   git clone https://github.com/vanshchoudharyy-01/quick-commerce-analytics.git
    `
 2. **View the Dashboard:** Open Powerbi/Quick Commerce Dashboard India.pbix in **Microsoft Power BI Desktop**.
 3. **Run Python / SQL Scripts:** Place the cleaned dataset inside Data set/ and run python/eda_analysis.py or Sql/sql_analysis.py.
+
+
+---
+
+## Author
+**Vansh Choudhary**  
+GitHub: [@vanshchoudharyy-01](https://github.com/vanshchoudharyy-01)
