@@ -1,5 +1,14 @@
-﻿Data set/
+﻿# Large Dataset & SQLite Database (>50MB GitHub limit)
+Data set/
 Sql/*.db
+
+# Python Cache & Temporary Editor Files
+__pycache__/
+*.pyc
 tempCodeRunnerFile.python
 Untitled-1.py
+
+# OS / System Files
 desktop.ini
+.DS_Store
+Thumbs.db
